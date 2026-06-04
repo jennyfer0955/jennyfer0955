@@ -31,9 +31,11 @@ Me enfoco en crear soluciones prácticas mientras continúo fortaleciendo mis ha
 
 ## 📂 Proyectos destacados
 
-### 🔹 HidalgoSecreto
+### 🔹 Hidalgo Secreto
 
+Sistema web turístico desarrollado con PHP, MySQL y JavaScript que permite explorar pueblos mágicos de Hidalgo mediante contenido dinámico, módulos interactivos (blog, galería, recomendaciones) e integración con mapas.
 
+🔗 https://github.com/jennyfer0955/HidalgoSecreto
 
 ---
 
