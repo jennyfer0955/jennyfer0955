@@ -1,16 +1,49 @@
-## Hi there 👋
+<h1 align="center">👩‍💻 Jennyfer Montes</h1>
 
-<!--
-**jennyfer0955/jennyfer0955** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Desarrolladora Junior enfocada en desarrollo web y construcción de aplicaciones funcionales
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+Soy desarrolladora junior apasionada por la tecnología y el desarrollo de software.
+Me enfoco en crear soluciones prácticas mientras continúo fortaleciendo mis habilidades técnicas.
+
+---
+
+## 🧠 Tecnologías y herramientas
+
+* 💻 Lenguajes: Java, JavaScript
+* 🌐 Desarrollo web: HTML, CSS
+* 🛠️ Herramientas: Git, GitHub, VS Code
+
+---
+
+## 📈 Actualmente
+
+* Aplicando buenas prácticas de desarrollo (organización de código)
+* Desarrollando proyectos prácticos enfocados en el aprendizaje de funcionalidades específicas
+* Fortaleciendo mis habilidades en desarrollo web y lógica de programación
+
+---
+
+## 📂 Proyectos destacados
+
+### 🔹 HidalgoSecreto
+
+
+
+---
+
+## 📫 Contacto
+
+* 📧 Email: [jennyfermontes049@gmail.com](mailto:jennyfermontes049@gmail.com)
+* 💼 GitHub: https://github.com/jennyfer0955
+
+---
+
+<p align="center">
+⭐ Siempre aprendiendo y mejorando como desarrolladora
+</p>
